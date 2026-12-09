@@ -440,7 +440,8 @@ Figma
 ....
 # OUTPUT:
 
-![alt text](<WhatsApp Image 2026-12-07 at 3.37.33 PM (1).jpeg>)
+<img width="1600" height="953" alt="image" src="https://github.com/user-attachments/assets/b1b1850c-e453-4d20-8cb3-9f940c4e962b" />
+
 
 
 # RESULT:
