@@ -29,7 +29,7 @@ Publish the website in the given URL.
 Figma
 
 # CODE:
-....
+`````
 # Home page
 
 <style>
@@ -437,7 +437,7 @@ Figma
   </p>
   <p class="coordinator-info">Co-ordintor -K Vedhika</p>
 </div>
-....
+`````
 # OUTPUT:
 
 <img width="1600" height="953" alt="image" src="https://github.com/user-attachments/assets/b1b1850c-e453-4d20-8cb3-9f940c4e962b" />
